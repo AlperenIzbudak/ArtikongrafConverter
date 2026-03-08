@@ -20,7 +20,7 @@ Veri klasorleri:
 ## Kurulum
 
 ```bash
-cd RadiationStudioStandalone
+cd AktinografConverter
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r python/requirements.txt
